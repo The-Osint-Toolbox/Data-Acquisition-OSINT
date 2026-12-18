@@ -151,6 +151,7 @@ Another stream of data worth considering is Data Broker data. Data collected whe
  <li><a href="emailosint.org">Email OSINT</a></li>
  <li><a href="https://github.com/infobyte/emploleaks">EmploLeaks</a></li>
  <li><a href="https://greylensresearch.github.io/filephish/">File Phish</a></lI> 
+ <li><a href="https://fingerprint.to/demo">Fingerprint</a></li>
  <li><a href="http://findpdfdoc.com/">FindPDF</a></li>
  <li><a href="https://data.fivethirtyeight.com/">FiveThirtyEight</a></li>
  <li><a href="https://github.com/doormanBreach/FreeDatabreaches/tree/main/breaches">Github Breach Directory</a></li>
